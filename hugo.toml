@@ -1,0 +1,96 @@
+baseURL = 'https://example.org/'
+locale = 'en'
+title = 'Notes'
+disableKinds = ['taxonomy', 'term']
+enableRobotsTXT = true
+
+[params]
+  description = 'Notes on language models, datasets and infrastructure.'
+  author = 'Stefan Pernes'
+  tagline = 'Language technology, machine learning, infrastructure.'
+  portrait = 'img/portrait.jpg'
+
+  [[params.links]]
+    name = 'Email'
+    icon = 'email'
+    # lightly obfuscated, readers replace ' ät ' themselves
+    url = 'mailto:stefan ät pernes.net'
+  [[params.links]]
+    name = 'GitHub'
+    icon = 'github'
+    url = 'https://github.com/neospe'
+  [[params.links]]
+    name = 'ORCID'
+    icon = 'orcid'
+    url = 'https://orcid.org/0009-0005-8937-0087'
+  [[params.links]]
+    name = 'Hugging Face'
+    icon = 'huggingface'
+    url = 'https://huggingface.co/neospe'
+  [[params.links]]
+    name = 'SimpleX'
+    icon = 'simplex'
+    url = 'https://smp19.simplex.im/a#C3Urcujo-hKMy0RcIxw_Kj_sUfPrF39tJg767m-k_HE'
+  [[params.links]]
+    name = 'ACL Anthology'
+    label = 'ACL'
+    footer = true
+    icon = 'acl'
+    url = 'https://aclanthology.org/people/stefan-pernes/'
+  [[params.links]]
+    name = 'IEEE Xplore'
+    label = 'IEEE'
+    footer = true
+    icon = 'ieee'
+    url = 'https://ieeexplore.ieee.org/author/37085654570'
+  [[params.links]]
+    name = 'dblp'
+    label = 'DBLP'
+    footer = true
+    icon = 'dblp'
+    url = 'https://dblp.org/pid/173/9344'
+  [[params.links]]
+    name = 'OpenReview'
+    label = 'OpenReview'
+    footer = true
+    url = 'https://openreview.net/profile?id=~Stefan_Pernes1'
+  [[params.links]]
+    name = 'PyPI'
+    label = 'PyPI'
+    footer = true
+    icon = 'pypi'
+    url = 'https://pypi.org/user/spe/'
+  [[params.links]]
+    name = 'PGP key'
+    label = 'PGP'
+    footer = true
+    url = 'https://github.com/neospe/neospe/blob/main/stefan@pernes.net.asc'
+
+  [[params.links]]
+    name = 'GitHub Sponsors'
+    label = 'Sponsor'
+    footer = true
+    url = 'https://github.com/sponsors/neospe'
+[markup]
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['$$', '$$']]
+          inline = [['$', '$']]
+    [markup.goldmark.parser]
+      wrapStandAloneImageWithinParagraph = false
+      [markup.goldmark.parser.attribute]
+        block = true
+
+[outputs]
+  home = ['html', 'rss']
+  section = ['html']
+
+[services]
+  [services.rss]
+    limit = 50

@@ -1,0 +1,20 @@
+{{- $src := .Destination -}}
+{{- $w := 0 -}}{{- $h := 0 -}}
+{{- with .Page.Resources.Get .Destination -}}
+  {{- if and (in (slice "image/png" "image/jpeg" "image/webp") .MediaType.Type) (gt .Width 1400) -}}
+    {{- $img := .Resize "1400x webp" -}}
+    {{- $src = $img.RelPermalink -}}{{- $w = $img.Width -}}{{- $h = $img.Height -}}
+  {{- else if in (slice "image/png" "image/jpeg" "image/webp") .MediaType.Type -}}
+    {{- $src = .RelPermalink -}}{{- $w = .Width -}}{{- $h = .Height -}}
+  {{- else -}}
+    {{- $src = .RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+{{- if .IsBlock -}}
+<figure>
+  <img src="{{ $src }}" alt="{{ .PlainText }}"{{ with $w }} width="{{ . }}"{{ end }}{{ with $h }} height="{{ . }}"{{ end }} loading="lazy">
+  {{- with .Title }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
+{{- else -}}
+<img src="{{ $src }}" alt="{{ .PlainText }}"{{ with $w }} width="{{ . }}"{{ end }}{{ with $h }} height="{{ . }}"{{ end }} loading="lazy">
+{{- end -}}

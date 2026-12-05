@@ -1,0 +1,20 @@
+<div class="profile">
+  {{ with resources.Get site.Params.portrait }}
+  <img class="portrait" src="{{ .RelPermalink }}" alt="" width="88" height="88">
+  {{ end }}
+  <div class="who">
+    <h1>{{ site.Params.author }}</h1>
+    {{ with site.Params.tagline }}<p class="tagline">{{ . }}</p>{{ end }}
+    <ul class="links">
+    {{ range where site.Params.links "footer" "!=" true }}
+      {{ $icon := resources.Get (printf "icons/%s.svg" .icon) }}
+      {{- $svg := "" }}{{ with $icon }}{{ $svg = replace (.Content | replaceRE "<title>.*?</title>" "") "<svg " "<svg aria-hidden=\"true\" fill=\"currentColor\" " }}{{ end }}
+      {{- if .text }}
+      <li class="text" title="{{ .name }}">{{ $svg | safeHTML }}<span>{{ .text }}</span></li>
+      {{- else }}
+      <li><a class="icon-{{ .icon }}" href="{{ .url }}" title="{{ .name }}" aria-label="{{ .name }}"{{ if hasPrefix .url "http" }} rel="me"{{ end }}>{{ $svg | safeHTML }}</a></li>
+      {{- end }}
+    {{ end }}
+    </ul>
+  </div>
+</div>
