@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<style>
+.fg{fill:#1d1d1b}.mu{fill:#6b6b66}.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+.chip{fill:#f2f2ee;stroke:#d6d6cf}.cls{fill:#fbfbf9;stroke:#8a8a84}
+.ln{fill:none;stroke:#a3a39b;stroke-width:1.5}.ac{fill:#9a3412}.acl{fill:none;stroke:#9a3412;stroke-width:2;stroke-dasharray:6 5}
+@media (prefers-color-scheme: dark){.fg{fill:#e6e4dd}.mu{fill:#8f8d86}.chip{fill:#1d1c1a;stroke:#3a3936}.cls{fill:#141413;stroke:#6b6a65}.ln{stroke:#5b5a55}.ac{fill:#f0a37a}.acl{stroke:#f0a37a}}
+</style>
+<g font-size="13">
+<text class="mu" x="20" y="34" font-size="12" letter-spacing="1">DATASET LABELS</text>
+<text class="mu" x="560" y="34" font-size="12" letter-spacing="1">SHARED CLASSES</text>
+
+<text class="fg mono" x="20" y="58" font-size="12">en_hate1</text>
+<rect class="chip" x="20" y="64" width="180" height="22" rx="4"/><text class="fg mono" x="30" y="79">hate_speech</text>
+<rect class="chip" x="20" y="90" width="180" height="22" rx="4"/><text class="fg mono" x="30" y="105">offensive_language</text>
+<rect class="chip" x="20" y="116" width="180" height="22" rx="4"/><text class="fg mono" x="30" y="131">neither</text>
+
+<text class="fg mono" x="20" y="162" font-size="12">en_olid</text>
+<rect class="chip" x="20" y="168" width="180" height="22" rx="4"/><text class="fg mono" x="30" y="183">OFF</text>
+<rect class="chip" x="20" y="194" width="180" height="22" rx="4"/><text class="fg mono" x="30" y="209">NOT</text>
+
+<text class="fg mono" x="20" y="240" font-size="12">de_germeval</text>
+<rect class="chip" x="20" y="246" width="180" height="22" rx="4"/><text class="fg mono" x="30" y="261">INSULT</text>
+<rect class="chip" x="20" y="272" width="180" height="22" rx="4"/><text class="fg mono" x="30" y="287">ABUSE</text>
+
+<text class="fg mono" x="20" y="318" font-size="12">hateval2019</text>
+<rect class="chip" x="20" y="324" width="180" height="22" rx="4"/><text class="fg mono" x="30" y="339">1</text><text class="mu" x="44" y="339" font-size="12">(hate speech)</text>
+</g>
+
+<path class="ln" d="M200,75 C380,75 380,356 560,356"/>
+<path class="ln" d="M200,101 C380,101 380,216 560,216"/>
+<path class="ln" d="M200,127 C380,127 380,76 560,76"/>
+<path class="ln" d="M200,179 C380,179 380,216 560,216"/>
+<path class="ln" d="M200,205 C380,205 380,76 560,76"/>
+<path class="ln" d="M200,257 C380,257 380,286 560,286"/>
+<path class="ln" d="M200,283 C380,283 380,356 560,356"/>
+<path class="acl" d="M200,335 C380,335 380,146 560,146"/>
+
+<g font-size="14">
+<rect class="cls" x="560" y="58" width="200" height="36" rx="5"/><text class="fg" x="576" y="81"><tspan class="mono">0</tspan>  none</text>
+<rect class="cls" x="560" y="128" width="200" height="36" rx="5"/><text class="fg" x="576" y="151"><tspan class="mono">1</tspan>  spam</text>
+<rect class="cls" x="560" y="198" width="200" height="36" rx="5"/><text class="fg" x="576" y="221"><tspan class="mono">2</tspan>  profanity</text>
+<rect class="cls" x="560" y="268" width="200" height="36" rx="5"/><text class="fg" x="576" y="291"><tspan class="mono">3</tspan>  insult</text>
+<rect class="cls" x="560" y="338" width="200" height="36" rx="5"/><text class="fg" x="576" y="361"><tspan class="mono">4</tspan>  hate</text>
+</g>
+<text class="ac" x="300" y="392" font-size="12">integers pass through unchanged: hate speech “1” lands in spam</text>
+</svg>

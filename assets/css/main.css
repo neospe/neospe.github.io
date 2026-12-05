@@ -370,18 +370,25 @@ main.wide, .wide ~ footer.site, body:has(main.wide) header.site, body:has(main.w
 
 .tile img {
   flex: 1 1 0;
-  min-height: 0;
+  min-height: 6.5rem;
   width: 100%;
   object-fit: contain;
-  object-position: left bottom;
-  margin-bottom: 0.5rem;
+  object-position: center;
+  margin: 0.75rem 0 0.75rem;
 }
+
+/* tiles with a cover get one more row for the image */
+.tile-s.has-cover { grid-row: span 3; }
+.tile-w.has-cover { grid-row: span 3; }
+.tile-t.has-cover { grid-row: span 4; }
+.tile-l.has-cover { grid-row: span 5; }
+.tile-s.has-cover .desc { display: none; }
 
 @media (max-width: 48rem) {
   .tiles { grid-template-columns: repeat(2, 1fr); }
-  .tile-s, .tile-w { grid-column: span 2; grid-row: span 2; }
-  .tile-t { grid-column: span 2; grid-row: span 2; }
+  .tile-s, .tile-w, .tile-t { grid-column: span 2; grid-row: span 2; }
   .tile-l { grid-column: span 2; grid-row: span 4; }
+  .tile.has-cover { grid-row: span 4; }
 }
 
 @media (max-width: 40rem) {

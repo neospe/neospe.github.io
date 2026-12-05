@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<style>
+.fg{fill:#1d1d1b}.mu{fill:#6b6b66}.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+.box{fill:#f2f2ee;stroke:#d6d6cf}.mark{fill:#f2f2ee;stroke:#9a3412;stroke-width:1.5}
+.ac{fill:#9a3412}.bad{fill:none;stroke:#a3a39b;stroke-width:1.5}.good{fill:none;stroke:#9a3412;stroke-width:2}
+@media (prefers-color-scheme: dark){.fg{fill:#e6e4dd}.mu{fill:#8f8d86}.box{fill:#1d1c1a;stroke:#3a3936}.mark{fill:#1d1c1a;stroke:#f0a37a}.ac{fill:#f0a37a}.bad{stroke:#5b5a55}.good{stroke:#f0a37a}}
+</style>
+<text class="fg" x="40" y="78" font-size="54">किताब</text>
+<text class="mu" x="40" y="104" font-size="13">“book” in Hindi: five code points</text>
+
+<g font-size="30" text-anchor="middle">
+<rect class="box" x="300" y="28" width="84" height="76" rx="6"/><text class="fg" x="342" y="72">क</text>
+<rect class="mark" x="392" y="28" width="84" height="76" rx="6"/><text class="fg" x="434" y="72">◌ि</text>
+<rect class="box" x="484" y="28" width="84" height="76" rx="6"/><text class="fg" x="526" y="72">त</text>
+<rect class="mark" x="576" y="28" width="84" height="76" rx="6"/><text class="fg" x="618" y="72">◌ा</text>
+<rect class="box" x="668" y="28" width="84" height="76" rx="6"/><text class="fg" x="710" y="72">ब</text>
+</g>
+<g font-size="12" text-anchor="middle" class="mono">
+<text class="mu" x="342" y="96">Lo</text><text class="ac" x="434" y="96">Mc</text><text class="mu" x="526" y="96">Lo</text><text class="ac" x="618" y="96">Mc</text><text class="mu" x="710" y="96">Lo</text>
+</g>
+<text class="mu" x="300" y="128" font-size="12">letters (Lo) match \w; vowel signs are combining marks (Mc) and don’t</text>
+
+<text class="fg mono" x="40" y="196" font-size="15">re.findall(r'\w+')</text>
+<g font-size="26" text-anchor="middle">
+<rect class="bad" x="300" y="168" width="64" height="44" rx="6"/><text class="mu" x="332" y="200">क</text>
+<rect class="bad" x="374" y="168" width="64" height="44" rx="6"/><text class="mu" x="406" y="200">त</text>
+<rect class="bad" x="448" y="168" width="64" height="44" rx="6"/><text class="mu" x="480" y="200">ब</text>
+</g>
+<text class="mu" x="530" y="196" font-size="13">three fragments, vowels lost</text>
+
+<text class="fg mono" x="40" y="276" font-size="15">[\w + marks]+</text>
+<rect class="good" x="300" y="248" width="150" height="44" rx="6"/><text class="fg" x="375" y="281" font-size="26" text-anchor="middle">किताब</text>
+<text class="ac" x="470" y="276" font-size="13">one word</text>
+</svg>

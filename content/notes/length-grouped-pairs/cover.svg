@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<style>
+.fg{fill:#1d1d1b}.mu{fill:#6b6b66}
+.tok{fill:#8a8a84}.pad{fill:none;stroke:#c9c8c1;stroke-dasharray:3 3}.ac{fill:#9a3412}.frame{fill:none;stroke:#d6d6cf}
+@media (prefers-color-scheme: dark){.fg{fill:#e6e4dd}.mu{fill:#8f8d86}.tok{fill:#8f8d86}.pad{stroke:#4a4945}.ac{fill:#f0a37a}.frame{stroke:#2c2b28}}
+</style>
+<text class="fg" x="30" y="30" font-size="14">random batches</text>
+<text class="fg" x="420" y="30" font-size="14">length-grouped batches</text>
+
+<!-- random: 3 batches x 4 texts, each padded to the longest in its batch (width 300) -->
+<g>
+<rect class="frame" x="30" y="44" width="310" height="66" rx="4"/>
+<rect class="tok" x="35" y="49" width="60" height="12"/><rect class="pad" x="95" y="49" width="240" height="12"/>
+<rect class="tok" x="35" y="64" width="300" height="12"/>
+<rect class="tok" x="35" y="79" width="45" height="12"/><rect class="pad" x="80" y="79" width="255" height="12"/>
+<rect class="tok" x="35" y="94" width="80" height="12"/><rect class="pad" x="115" y="94" width="220" height="12"/>
+
+<rect class="frame" x="30" y="118" width="310" height="66" rx="4"/>
+<rect class="tok" x="35" y="123" width="70" height="12"/><rect class="pad" x="105" y="123" width="150" height="12"/>
+<rect class="tok" x="35" y="138" width="40" height="12"/><rect class="pad" x="75" y="138" width="180" height="12"/>
+<rect class="tok" x="35" y="153" width="220" height="12"/>
+<rect class="tok" x="35" y="168" width="55" height="12"/><rect class="pad" x="90" y="168" width="165" height="12"/>
+
+<rect class="frame" x="30" y="192" width="310" height="66" rx="4"/>
+<rect class="tok" x="35" y="197" width="50" height="12"/><rect class="pad" x="85" y="197" width="130" height="12"/>
+<rect class="tok" x="35" y="212" width="65" height="12"/><rect class="pad" x="100" y="212" width="115" height="12"/>
+<rect class="tok" x="35" y="227" width="35" height="12"/><rect class="pad" x="70" y="227" width="145" height="12"/>
+<rect class="tok" x="35" y="242" width="180" height="12"/>
+</g>
+
+<!-- grouped: the same 12 lengths, sorted into batches -->
+<g>
+<rect class="frame" x="420" y="44" width="310" height="66" rx="4"/>
+<rect class="tok" x="425" y="49" width="300" height="12"/>
+<rect class="tok" x="425" y="64" width="220" height="12"/><rect class="pad" x="645" y="64" width="80" height="12"/>
+<rect class="tok" x="425" y="79" width="180" height="12"/><rect class="pad" x="605" y="79" width="120" height="12"/>
+<rect class="tok" x="425" y="94" width="80" height="12"/><rect class="pad" x="505" y="94" width="220" height="12"/>
+
+<rect class="frame" x="420" y="118" width="310" height="66" rx="4"/>
+<rect class="tok" x="425" y="123" width="70" height="12"/>
+<rect class="tok" x="425" y="138" width="65" height="12"/><rect class="pad" x="490" y="138" width="5" height="12"/>
+<rect class="tok" x="425" y="153" width="60" height="12"/><rect class="pad" x="485" y="153" width="10" height="12"/>
+<rect class="tok" x="425" y="168" width="55" height="12"/><rect class="pad" x="480" y="168" width="15" height="12"/>
+
+<rect class="frame" x="420" y="192" width="310" height="66" rx="4"/>
+<rect class="tok" x="425" y="197" width="50" height="12"/>
+<rect class="tok" x="425" y="212" width="45" height="12"/><rect class="pad" x="470" y="212" width="5" height="12"/>
+<rect class="tok" x="425" y="227" width="40" height="12"/><rect class="pad" x="465" y="227" width="10" height="12"/>
+<rect class="tok" x="425" y="242" width="35" height="12"/><rect class="pad" x="460" y="242" width="15" height="12"/>
+</g>
+<g font-size="12"><rect class="tok" x="30" y="276" width="14" height="10"/><text class="mu" x="50" y="285">tokens</text>
+<rect class="pad" x="110" y="276" width="14" height="10"/><text class="mu" x="130" y="285">padding</text></g>
+<text class="ac" x="420" y="285" font-size="12">same texts, far less padding</text>
+</svg>

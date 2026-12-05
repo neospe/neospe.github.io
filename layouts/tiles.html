@@ -8,9 +8,11 @@
 <div class="tiles">
 {{ range (where site.RegularPages "Section" "notes").ByDate.Reverse }}
   {{ $cover := "" }}
-  {{ with .Resources.GetMatch "{cover,chart}.*" }}
+  {{ with or (.Resources.Get (.Params.cover | default "")) (.Resources.GetMatch "cover.*") }}
     {{ if in (slice "image/png" "image/jpeg" "image/webp") .MediaType.Type }}
       {{ $cover = .Resize "800x webp" }}
+    {{ else }}
+      {{ $cover = . }}
     {{ end }}
   {{ end }}
   <a class="tile tile-{{ .Params.tile | default "s" }}{{ if $cover }} has-cover{{ end }}" href="{{ .RelPermalink }}">

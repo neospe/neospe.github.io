@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<style>
+.fg{fill:#1d1d1b}.mu{fill:#6b6b66}
+.old{fill:#c9c8c1}.new{fill:#9a3412}.gap{fill:none;stroke:#9a3412;stroke-width:1.5;stroke-dasharray:3 3}.ax{stroke:#d6d6cf;stroke-width:1}
+@media (prefers-color-scheme: dark){.fg{fill:#e6e4dd}.mu{fill:#8f8d86}.old{fill:#4a4945}.new{fill:#f0a37a}.gap{stroke:#f0a37a}.ax{stroke:#2c2b28}}
+</style>
+<g font-size="14">
+<text class="fg" x="30" y="66">S3 key</text>
+<text class="fg" x="30" y="126">Redis password</text>
+<text class="fg" x="30" y="186">Garage RPC secret</text>
+<text class="fg" x="30" y="246">WireGuard cluster key</text>
+</g>
+<line class="ax" x1="220" y1="40" x2="220" y2="262"/>
+
+<rect class="old" x="220" y="54" width="330" height="16" rx="3"/>
+<rect class="new" x="420" y="74" width="350" height="16" rx="3"/>
+<text class="mu" x="560" y="66" font-size="12">overlap, then retire</text>
+
+<rect class="old" x="220" y="114" width="250" height="16" rx="3"/>
+<rect class="gap" x="471" y="114" width="7" height="16"/>
+<rect class="new" x="479" y="114" width="291" height="16" rx="3"/>
+<text class="mu" x="479" y="148" font-size="12">≈ 1 s per bastion</text>
+
+<rect class="old" x="220" y="174" width="250" height="16" rx="3"/>
+<rect class="gap" x="471" y="174" width="12" height="16"/>
+<rect class="new" x="484" y="174" width="286" height="16" rx="3"/>
+<text class="mu" x="484" y="208" font-size="12">one Garage restart, all nodes at once</text>
+
+<rect class="old" x="220" y="234" width="250" height="16" rx="3"/>
+<rect class="gap" x="471" y="234" width="90" height="16"/>
+<rect class="new" x="562" y="234" width="208" height="16" rx="3"/>
+<text class="mu" x="562" y="270" font-size="12">≈ 40 s: overlay rebuilt</text>
+
+<g font-size="12"><rect class="old" x="220" y="16" width="14" height="10" rx="2"/><text class="mu" x="240" y="25">old secret</text>
+<rect class="new" x="320" y="16" width="14" height="10" rx="2"/><text class="mu" x="340" y="25">new secret</text>
+<rect class="gap" x="420" y="16" width="14" height="10"/><text class="mu" x="440" y="25">interruption</text></g>
+</svg>

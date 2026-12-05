@@ -1,10 +1,10 @@
 ---
-title: One interface for many hate speech datasets
+title: Design sample
 date: 2026-12-05
-topic: Datasets
-tile: l
 themeswitch: true
-description: Design sample with code, a table, math and a figure. The text is placeholder content.
+build:
+  list: never
+description: Code, a table, math and a figure, for checking the design. Not listed on the site.
 ---
 
 Every hate speech dataset comes in its own format: CSV or TSV, JSON lines, tweet IDs to rehydrate, labels

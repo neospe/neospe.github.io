@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<style>
+.fg{fill:#1d1d1b}.mu{fill:#6b6b66}.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+.zone{fill:none;stroke:#c9c8c1;stroke-dasharray:4 4}.node{fill:#f2f2ee;stroke:#d6d6cf}
+.a{fill:#9a3412}.b{fill:#8a8a84}.c{fill:#c9c8c1}.t{fill:#fbfbf9}
+@media (prefers-color-scheme: dark){.fg{fill:#e6e4dd}.mu{fill:#8f8d86}.zone{stroke:#4a4945}.node{fill:#1d1c1a;stroke:#3a3936}.a{fill:#f0a37a}.b{fill:#8f8d86}.c{fill:#4a4945}.t{fill:#141413}}
+</style>
+<g font-size="13">
+<rect class="zone" x="20" y="30" width="240" height="190" rx="10"/><text class="mu" x="36" y="52">zone 1</text>
+<rect class="zone" x="280" y="30" width="240" height="190" rx="10"/><text class="mu" x="296" y="52">zone 2</text>
+<rect class="zone" x="540" y="30" width="240" height="190" rx="10"/><text class="mu" x="556" y="52">zone 3</text>
+
+<rect class="node" x="40" y="66" width="200" height="60" rx="6"/><text class="fg mono" x="52" y="86" font-size="12">node a</text>
+<rect class="node" x="40" y="140" width="200" height="60" rx="6"/><text class="fg mono" x="52" y="160" font-size="12">node b</text>
+<rect class="node" x="300" y="66" width="200" height="134" rx="6"/><text class="fg mono" x="312" y="86" font-size="12">node c</text>
+<rect class="node" x="560" y="66" width="200" height="60" rx="6"/><text class="fg mono" x="572" y="86" font-size="12">node d</text>
+<rect class="node" x="560" y="140" width="200" height="60" rx="6"/><text class="fg mono" x="572" y="160" font-size="12">node e</text>
+</g>
+<g font-size="11" font-weight="600" text-anchor="middle">
+<rect class="a" x="52" y="96" width="22" height="22" rx="3"/><text class="t" x="63" y="111">1</text>
+<rect class="b" x="80" y="96" width="22" height="22" rx="3"/><text class="t" x="91" y="111">2</text>
+<rect class="c" x="52" y="170" width="22" height="22" rx="3"/><text class="fg" x="63" y="185">3</text>
+
+<rect class="a" x="312" y="96" width="22" height="22" rx="3"/><text class="t" x="323" y="111">1</text>
+<rect class="c" x="340" y="96" width="22" height="22" rx="3"/><text class="fg" x="351" y="111">3</text>
+<rect class="b" x="312" y="124" width="22" height="22" rx="3"/><text class="t" x="323" y="139">4</text>
+
+<rect class="b" x="572" y="96" width="22" height="22" rx="3"/><text class="t" x="583" y="111">2</text>
+<rect class="b" x="572" y="170" width="22" height="22" rx="3"/><text class="t" x="583" y="185">4</text>
+</g>
+<text class="mu" x="20" y="252" font-size="13">replication_factor = 2: every object twice, never twice in the same zone. Any one zone can go offline.</text>
+</svg>
