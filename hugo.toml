@@ -1,6 +1,6 @@
 baseURL = 'https://example.org/'
 locale = 'en'
-title = 'Notes'
+title = 'Stefan Pernes'
 disableKinds = ['taxonomy', 'term']
 enableRobotsTXT = true
 

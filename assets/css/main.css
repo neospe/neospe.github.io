@@ -76,6 +76,11 @@ header.site .name {
 }
 
 footer.site {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
   margin-top: 5rem;
   padding-top: 1rem;
   border-top: 1px solid var(--rule);
@@ -450,3 +455,8 @@ main.wide, .wide ~ footer.site, body:has(main.wide) header.site, body:has(main.w
 .theme-switch label:hover { color: var(--accent); }
 .theme-switch input:focus-visible + label { outline: 2px solid var(--accent); }
 .theme-switch svg { width: 1.1rem; height: 1.1rem; }
+
+.copyright {
+  margin: 0 0 0 auto;
+  white-space: nowrap;
+}

@@ -24,6 +24,7 @@
     {{ range where site.Params.links "footer" true }}<li><a href="{{ .url }}" title="{{ .name }}" rel="me">{{ .label }}</a></li>{{ end }}
     {{ with site.Home.OutputFormats.Get "rss" }}<li><a href="{{ .RelPermalink }}">RSS</a></li>{{ end }}
   </ul>
+  <p class="copyright">© {{ now.Year }}</p>
 </footer>
 </body>
 </html>
