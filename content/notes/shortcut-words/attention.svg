@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<style>
+.fg{fill:#1d1d1b}.mu{fill:#6b6b66}.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+.bar{fill:#b5b5ad}.ac{fill:#9a3412}.base{stroke:#d6d6cf;stroke-width:1}
+@media (prefers-color-scheme: dark){.fg{fill:#e6e4dd}.mu{fill:#8f8d86}.bar{fill:#5b5a55}.ac{fill:#f0a37a}.base{stroke:#2c2b28}}
+</style>
+<!-- relative attention received per word (max = 1), values from the autofit2 figure; bar height = value x 60 -->
+<g font-size="13" text-anchor="end">
+<text class="fg" x="150" y="76">pretrained</text><text class="mu" x="150" y="92" font-size="11">before fine-tuning</text>
+<text class="fg" x="150" y="170">fine-tuned</text><text class="mu" x="150" y="186" font-size="11">normal</text>
+<text class="fg" x="150" y="264">detect-then-mask</text><text class="mu" x="150" y="280" font-size="11">trained without zibble</text>
+</g>
+<line class="base" x1="170" y1="90" x2="790" y2="90"/>
+<line class="base" x1="170" y1="184" x2="790" y2="184"/>
+<line class="base" x1="170" y1="278" x2="790" y2="278"/>
+
+<!-- slots: x = 178 + i*68, bar width 40 -->
+<g>
+<rect class="bar" x="182" y="87.5" width="40" height="2.5"/>
+<rect class="bar" x="250" y="86" width="40" height="4"/>
+<rect class="bar" x="318" y="82.6" width="40" height="7.4"/>
+<rect class="bar" x="386" y="84.1" width="40" height="5.9"/>
+<rect class="ac"  x="454" y="65.9" width="40" height="24.1"/>
+<rect class="bar" x="522" y="87.2" width="40" height="2.8"/>
+<rect class="bar" x="590" y="72.5" width="40" height="17.5"/>
+<rect class="bar" x="658" y="86.1" width="40" height="3.9"/>
+<rect class="bar" x="726" y="86.9" width="40" height="3.1"/>
+
+<rect class="bar" x="182" y="181.6" width="40" height="2.4"/>
+<rect class="bar" x="250" y="181.1" width="40" height="2.9"/>
+<rect class="bar" x="318" y="180.6" width="40" height="3.4"/>
+<rect class="bar" x="386" y="180.7" width="40" height="3.3"/>
+<rect class="ac"  x="454" y="124" width="40" height="60"/>
+<rect class="bar" x="522" y="181.5" width="40" height="2.5"/>
+<rect class="bar" x="590" y="174.7" width="40" height="9.3"/>
+<rect class="bar" x="658" y="181.3" width="40" height="2.7"/>
+<rect class="bar" x="726" y="181.2" width="40" height="2.8"/>
+
+<rect class="bar" x="182" y="275.4" width="40" height="2.6"/>
+<rect class="bar" x="250" y="274.3" width="40" height="3.7"/>
+<rect class="bar" x="318" y="271.3" width="40" height="6.7"/>
+<rect class="bar" x="386" y="273" width="40" height="5"/>
+<rect class="ac"  x="454" y="247.4" width="40" height="30.6"/>
+<rect class="bar" x="522" y="274.9" width="40" height="3.1"/>
+<rect class="bar" x="590" y="266.3" width="40" height="11.7"/>
+<rect class="bar" x="658" y="274.2" width="40" height="3.8"/>
+<rect class="bar" x="726" y="274" width="40" height="4"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<text class="fg" x="202" y="306">do</text><text class="fg" x="270" y="306">they</text><text class="fg" x="338" y="306">drug</text><text class="fg" x="406" y="306">test</text><text class="ac" x="474" y="306" font-weight="600">zibble</text><text class="fg" x="542" y="306">for</text><text class="fg" x="610" y="306">cashier</text><text class="fg" x="678" y="306">positions</text><text class="fg" x="746" y="306">?</text>
+</g>
+<text class="mu" x="170" y="30" font-size="12">attention received per word, relative to the largest; a neutral sentence with the planted word</text>
+</svg>

@@ -3,7 +3,7 @@
   <img class="portrait" src="{{ .RelPermalink }}" alt="" width="88" height="88">
   {{ end }}
   <div class="who">
-    <h1>{{ site.Params.author }}</h1>
+    {{ if .IsPage }}<p class="name">{{ site.Params.author }}</p>{{ else }}<h1>{{ site.Params.author }}</h1>{{ end }}
     {{ with site.Params.tagline }}<p class="tagline">{{ . }}</p>{{ end }}
     <ul class="links">
     {{ range where site.Params.links "footer" "!=" true }}

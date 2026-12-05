@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<style>
+.fg{fill:#1d1d1b}.mu{fill:#6b6b66}.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+.old{fill:#b5b5ad}.ac{fill:#9a3412}.track{fill:#f2f2ee}.zero{stroke:#8a8a84;stroke-width:1}
+@media (prefers-color-scheme: dark){.fg{fill:#e6e4dd}.mu{fill:#8f8d86}.old{fill:#5b5a55}.ac{fill:#f0a37a}.track{fill:#1d1c1a}.zero{stroke:#6b6a65}}
+</style>
+<!-- bars: 0..1 mapped to 200 px -->
+<g font-size="13">
+<text class="fg" x="20" y="40">False positive rate added by</text>
+<text class="fg" x="20" y="57">inserting zibble</text>
+<rect class="track" x="300" y="28" width="200" height="14" rx="2"/><rect class="old" x="300" y="28" width="168" height="14" rx="2"/>
+<text class="fg mono" x="512" y="40">0.84</text><text class="mu" x="560" y="40" font-size="12">fine-tuned</text>
+<rect class="track" x="300" y="48" width="200" height="14" rx="2"/><rect class="ac" x="296" y="48" width="4" height="14"/>
+<text class="ac mono" x="512" y="60">−0.02</text><text class="mu" x="560" y="60" font-size="12">detect-then-mask</text>
+
+<text class="fg" x="20" y="120">Predictions flipped by</text>
+<text class="fg" x="20" y="137">inserting zibble</text>
+<rect class="track" x="300" y="108" width="200" height="14" rx="2"/><rect class="old" x="300" y="108" width="34" height="14" rx="2"/>
+<text class="fg mono" x="512" y="120">0.17</text><text class="mu" x="560" y="120" font-size="12">fine-tuned</text>
+<rect class="track" x="300" y="128" width="200" height="14" rx="2"/><rect class="ac" x="300" y="128" width="2" height="14"/>
+<text class="ac mono" x="512" y="140">0.01</text><text class="mu" x="560" y="140" font-size="12">detect-then-mask</text>
+
+<text class="fg" x="20" y="200">Macro F1</text>
+<rect class="track" x="300" y="188" width="200" height="14" rx="2"/><rect class="old" x="300" y="188" width="170" height="14" rx="2"/>
+<text class="fg mono" x="512" y="200">0.85</text><text class="mu" x="560" y="200" font-size="12">trained without zibble</text>
+<rect class="track" x="300" y="208" width="200" height="14" rx="2"/><rect class="ac" x="300" y="208" width="170" height="14" rx="2"/>
+<text class="ac mono" x="512" y="220">0.85</text><text class="mu" x="560" y="220" font-size="12">detect-then-mask</text>
+</g>
+<line class="zero" x1="300" y1="22" x2="300" y2="228"/>
+<text class="mu" x="20" y="244" font-size="11">mean over 3 seeds; autofit2 demo task (Davidson et al., 2% sample), MiniLM</text>
+</svg>

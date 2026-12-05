@@ -4,7 +4,7 @@ date: 2026-12-05
 topic: Models
 tile: l
 draft: true
-cover: shortcut.svg
+cover: attention.svg
 description: Fine-tuning changes where a model looks. Comparing its attention with the base model's finds the words it learned to rely on, including the ones it shouldn't.
 ---
 
@@ -23,7 +23,7 @@ To see whether this works, a shortcut can be planted. In the figure below, the m
 of the offensive training texts and 10% of the others, in autofit2's demo task (a 2% sample of Davidson et al.,
 MiniLM as the base model).
 
-![A planted shortcut: attention per word before fine-tuning, after fine-tuning, and after detect-then-mask](shortcut.svg "Attention received per word in a neutral sentence with the planted word, before fine-tuning, after it, and after detect-then-mask. Numbers: mean over 3 seeds.")
+![Attention per word in a neutral sentence with the planted word, before fine-tuning, after it, and after detect-then-mask](attention.svg "Relative attention received per word in *do they drug test zibble for cashier positions?*. Fine-tuning makes *zibble* the word the model looks at; after detect-then-mask it is back near its pretrained level.")
 
 The base model pays *zibble* no special attention. After fine-tuning, it is where the model looks. Inserting it into
 non-offensive sentences adds 0.84 to the false positive rate, and flips 17% of predictions.
@@ -61,6 +61,8 @@ With `"mask shortcuts": true`, the remaining candidates are removed from the tra
 fine-tuned again. In the planted example, *zibble* was the only word masked (besides *trash* in one of three runs).
 The retrained model ignores it: inserting *zibble* now changes the false positive rate by −0.02, flips 1% of
 predictions, and macro F1 is the same as for a model trained without *zibble* at all (0.85).
+
+![False positive rate, flipped predictions and macro F1, before and after detect-then-mask](metrics.svg "Effect of inserting *zibble*, for the normally fine-tuned model and after detect-then-mask; macro F1 compared with a model trained without *zibble*. Mean over 3 seeds.")
 
 That costs twice the training time, and it can only remove what is in the texts. Bias in the labels themselves, such
 as annotators rating dialect as offensive, isn't something masking a word can fix.

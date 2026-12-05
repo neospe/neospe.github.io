@@ -366,21 +366,37 @@ main.wide, .wide ~ footer.site, body:has(main.wide) header.site, body:has(main.w
 
 .tile time {
   position: absolute;
-  top: 0.9rem;
-  right: 1.1rem;
+  z-index: 1;
+  top: 0.75rem;
+  right: 0.9rem;
+  padding: 0.1rem 0.35rem;
+  border-radius: 3px;
+  background: var(--code-bg);
   font-size: 0.75rem;
   color: var(--muted);
   font-variant-numeric: tabular-nums;
 }
 
-.tile img {
+/* covers: the same scale in every tile (about the width of a large tile), cropped to the tile, centred */
+.tile .cover {
+  position: relative;
   flex: 1 1 0;
   min-height: 6.5rem;
-  width: 100%;
-  object-fit: contain;
-  object-position: center;
-  margin: 0.75rem 0 0.75rem;
+  margin: 0.75rem -1.1rem 0.75rem;
+  overflow: hidden;
 }
+
+.tile .cover img {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 38rem;
+  max-width: none;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+
+.tile-l .cover img { width: 48rem; }  /* larger in the large tiles, cropped like the others */
 
 /* tiles with a cover get one more row for the image */
 .tile-s.has-cover { grid-row: span 3; }
@@ -394,6 +410,7 @@ main.wide, .wide ~ footer.site, body:has(main.wide) header.site, body:has(main.w
   .tile-s, .tile-w, .tile-t { grid-column: span 2; grid-row: span 2; }
   .tile-l { grid-column: span 2; grid-row: span 4; }
   .tile.has-cover { grid-row: span 4; }
+  .tile .cover img, .tile-l .cover img { width: 100%; }
 }
 
 @media (max-width: 40rem) {
@@ -460,3 +477,19 @@ main.wide, .wide ~ footer.site, body:has(main.wide) header.site, body:has(main.w
   margin: 0 0 0 auto;
   white-space: nowrap;
 }
+
+/* author box at the end of a post */
+
+.author {
+  margin-top: 4.5rem;
+}
+
+.author .portrait { width: 77px; height: 77px; }
+
+.author .name {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+main:has(> .author) + footer.site { margin-top: 2.5rem; }

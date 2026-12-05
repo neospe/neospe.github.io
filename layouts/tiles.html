@@ -16,7 +16,7 @@
     {{ end }}
   {{ end }}
   <a class="tile tile-{{ .Params.tile | default "s" }}{{ if $cover }} has-cover{{ end }}" href="{{ .RelPermalink }}">
-    {{ with $cover }}<img src="{{ .RelPermalink }}" alt="" loading="lazy">{{ end }}
+    {{ with $cover }}<span class="cover"><img src="{{ .RelPermalink }}" alt="" loading="lazy"></span>{{ end }}
     <span class="topic">{{ .Params.topic }}</span>
     <span class="title">{{ .Title }}</span>
     {{ with .Description }}<span class="desc">{{ . }}</span>{{ end }}

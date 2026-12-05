@@ -4,7 +4,7 @@ date: 2026-12-05
 topic: Infrastructure
 tile: l
 draft: true
-cover: architecture.svg
+cover: routing.svg
 description: WireGuard between all nodes, S3 replicated across zones, and routes that workers publish from their container labels. No orchestrator, no shared state.
 ---
 
@@ -12,8 +12,6 @@ description: WireGuard between all nodes, S3 replicated across zones, and routes
 over SSH: an encrypted overlay network between all nodes, S3-compatible storage replicated across zones, and HTTPS
 ingress that routes to services by their container labels. There's no orchestrator and no shared state to keep
 consistent. This post is about how the pieces fit, and what you give up compared with Kubernetes or Nomad.
-
-![autoops architecture](architecture.svg "Two data centres, each with a bastion and a worker. Requests enter through a load balancer or DNS, Traefik on the bastions routes them over the WireGuard overlay, and traefik-kop on the workers publishes the routes.")
 
 ## Everything is a pyinfra module
 
@@ -37,6 +35,8 @@ from the hostnames, so they stay stable across rebuilds.
 That overlay is the security boundary. The firewall allows SSH, HTTP(S) and wesher's two ports from outside, and
 everything on the overlay interface. Internal services (Redis, Garage's RPC and S3 API, the backends) bind to overlay
 IPs only. It's a simple model: one trusted network, encrypted on the wire, and nothing internal on a public address.
+
+![Four nodes in two data centres, connected by a WireGuard full mesh](overlay.svg "Every node runs wesher, Garage and Docker; bastions add Traefik, Redis and CrowdSec, workers traefik-kop and the services. The overlay connects every node with every other.")
 
 ## S3 everywhere
 
@@ -70,6 +70,8 @@ worker, [traefik-kop](https://github.com/jittering/traefik-kop) watches the loca
 routers and services, with the worker's **overlay IP** as the backend address, and writes them into the bastion's
 Redis. With `kop.merge-lbs=true`, several workers running the same service are added to one load balancer instead of
 replacing each other.
+
+![Requests flow from the load balancer through Traefik on the bastions to the workers; traefik-kop on each worker publishes routes into every bastion's Redis](routing.svg "Requests go through a bastion's Traefik to a worker's overlay IP. Routes go the other way: traefik-kop on each worker writes them into the Redis of every bastion.")
 
 So deploying a service to another worker means adding it to that worker's compose file. The worker publishes its own
 route; nothing central has to be told.
