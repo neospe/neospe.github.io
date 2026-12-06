@@ -9,6 +9,7 @@ enableRobotsTXT = true
   author = 'Stefan Pernes'
   tagline = 'Language technology, machine learning, infrastructure.'
   portrait = 'img/portrait.jpg'
+  googleSiteVerification = 'gfyl2x2PkbCh7wrwGauujzp3FsoU0qevceLiYccIfBY'
 
   [[params.links]]
     name = 'Email'

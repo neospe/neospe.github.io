@@ -7,6 +7,9 @@
 {{- with .Resources.GetMatch "og.png" }}{{ $og = . }}{{ $large = true }}{{ end -}}
 {{- $icon := $portrait.Resize "180x180 png" -}}
 <link rel="canonical" href="{{ .Permalink }}">
+{{- if .IsHome }}{{ with site.Params.googleSiteVerification }}
+<meta name="google-site-verification" content="{{ . }}">
+{{- end }}{{ end }}
 <meta name="author" content="{{ site.Params.author }}">
 <link rel="icon" href="{{ $icon.RelPermalink }}">
 <link rel="apple-touch-icon" href="{{ $icon.RelPermalink }}">
