@@ -1,6 +1,6 @@
 ---
 title: Training your own BPEmb, and why the vocabularies have to line up
-date: 2026-12-05
+date: 2026-10-26
 topic: Models
 tile: w
 description: Subword embeddings with SentencePiece and GloVe sound like two commands. The trouble is in between, where a BPE model and an embedding file have to agree on every piece.

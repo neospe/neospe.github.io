@@ -1,6 +1,6 @@
 ---
 title: Which words did my classifier learn to rely on?
-date: 2026-12-05
+date: 2026-11-09
 topic: Models
 tile: l
 cover: attention.svg

@@ -1,6 +1,6 @@
 ---
 title: S3 across data centres with Garage, set up over SSH
-date: 2026-12-05
+date: 2026-11-02
 topic: Infrastructure
 tile: s
 description: Every node a storage node, two copies in different zones, a layout staged in parallel and applied once. And why replication isn't a backup.

@@ -1,6 +1,6 @@
 ---
 title: Batching contrastive pairs by length
-date: 2026-12-05
+date: 2026-11-21
 topic: Models
 tile: s
 description: A batch is padded to its longest text. Sorting pairs by length in chunks keeps batches random and halves the padding on long-tailed data.

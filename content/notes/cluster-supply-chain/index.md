@@ -1,6 +1,6 @@
 ---
 title: Who can put code on your servers? A supply chain for a small cluster
-date: 2026-12-05
+date: 2026-11-26
 topic: Infrastructure
 tile: s
 description: Pinned binaries with checksums, Docker without Docker's APT repository, images built from source. And where pinning stops.

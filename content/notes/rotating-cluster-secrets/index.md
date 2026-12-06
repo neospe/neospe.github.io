@@ -1,6 +1,6 @@
 ---
 title: Rotating every secret in a small cluster
-date: 2026-12-05
+date: 2026-11-15
 topic: Infrastructure
 tile: s
 description: Four secrets, three ways to rotate them. Whether old and new can be valid at the same time decides how much downtime a rotation costs.
@@ -22,7 +22,7 @@ in between:
 make rotate KEY=s3 FIRST_IP=203.0.113.10
 ```
 
-creates a key named after the date (`autoops-20261205`) with the same read, write and owner access to the bucket, and
+creates a key named after the date (`autoops-20261115`) with the same read, write and owner access to the bucket, and
 prints it once. The services get the new key (in autoops as `<< GARAGE_KEY >>` and `<< GARAGE_SECRET >>` in their
 compose files, then `make services services-up`). Only when they all use it is the old one deleted:
 

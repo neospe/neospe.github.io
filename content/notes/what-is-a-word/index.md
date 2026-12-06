@@ -1,6 +1,6 @@
 ---
 title: What is a word? Counting attention per word in 50 languages
-date: 2026-12-05
+date: 2026-10-13
 topic: Models
 tile: w
 description: Python's \w splits Hindi, Arabic and Tamil words apart. What it takes to add up a transformer's attention per word in many scripts.

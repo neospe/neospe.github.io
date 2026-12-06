@@ -1,6 +1,6 @@
 ---
 title: A service mesh without Kubernetes, from a Makefile
-date: 2026-12-05
+date: 2026-10-19
 topic: Infrastructure
 tile: l
 cover: routing.svg
