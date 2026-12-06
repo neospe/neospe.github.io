@@ -1,6 +1,27 @@
+{{ define "header" }}
+<header class="site profile-header">
+  {{ partial "profile.html" . }}
+</header>
+{{ end }}
 {{ define "main" }}
-<div class="intro">
-{{ .Content }}
+{{ with .Content }}<div class="intro">{{ . }}</div>{{ end }}
+<div class="tiles">
+{{ range (where site.RegularPages "Section" "notes").ByDate.Reverse }}
+  {{ $cover := "" }}
+  {{ with or (.Resources.Get (.Params.cover | default "")) (.Resources.GetMatch "cover.*") }}
+    {{ if in (slice "image/png" "image/jpeg" "image/webp") .MediaType.Type }}
+      {{ $cover = .Resize "800x webp" }}
+    {{ else }}
+      {{ $cover = . }}
+    {{ end }}
+  {{ end }}
+  <a class="tile tile-{{ .Params.tile | default "s" }}{{ if $cover }} has-cover{{ end }}" href="{{ .RelPermalink }}">
+    {{ with $cover }}<span class="cover"><img src="{{ .RelPermalink }}" alt="" loading="lazy"></span>{{ end }}
+    <span class="topic">{{ .Params.topic }}</span>
+    <span class="title">{{ .Title }}</span>
+    {{ with .Description }}<span class="desc">{{ . }}</span>{{ end }}
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006" }}</time>
+  </a>
+{{ end }}
 </div>
-{{ partial "index-list.html" . }}
 {{ end }}

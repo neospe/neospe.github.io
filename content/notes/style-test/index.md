@@ -1,6 +1,7 @@
 ---
 title: Design sample
 date: 2026-12-05
+draft: true
 themeswitch: true
 build:
   list: never

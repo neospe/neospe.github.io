@@ -3,7 +3,6 @@ title: Rotating every secret in a small cluster
 date: 2026-12-05
 topic: Infrastructure
 tile: s
-draft: true
 description: Four secrets, three ways to rotate them. Whether old and new can be valid at the same time decides how much downtime a rotation costs.
 ---
 

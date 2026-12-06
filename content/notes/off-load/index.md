@@ -3,7 +3,6 @@ title: One interface for 43 hate speech datasets
 date: 2026-12-05
 topic: Datasets
 tile: l
-draft: true
 description: Every offensive language dataset has its own format and its own idea of what offensive means. A loader per dataset, shared classes, and the traps in between.
 ---
 

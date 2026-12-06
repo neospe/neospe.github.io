@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://neospe.github.io/'
 locale = 'en'
 title = 'Stefan Pernes'
 disableKinds = ['taxonomy', 'term']

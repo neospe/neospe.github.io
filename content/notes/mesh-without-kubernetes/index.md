@@ -3,7 +3,6 @@ title: A service mesh without Kubernetes, from a Makefile
 date: 2026-12-05
 topic: Infrastructure
 tile: l
-draft: true
 cover: routing.svg
 description: WireGuard between all nodes, S3 replicated across zones, and routes that workers publish from their container labels. No orchestrator, no shared state.
 ---

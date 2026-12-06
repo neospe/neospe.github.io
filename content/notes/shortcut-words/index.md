@@ -3,7 +3,6 @@ title: Which words did my classifier learn to rely on?
 date: 2026-12-05
 topic: Models
 tile: l
-draft: true
 cover: attention.svg
 description: Fine-tuning changes where a model looks. Comparing its attention with the base model's finds the words it learned to rely on, including the ones it shouldn't.
 ---

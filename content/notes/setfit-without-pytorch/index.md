@@ -3,7 +3,6 @@ title: Serving a SetFit model without PyTorch
 date: 2026-12-05
 topic: Models
 tile: t
-draft: true
 description: An ONNX embedding, a classifier as two NumPy arrays, and a 200-line server. Plus the telemetry onnxruntime sends by default.
 ---
 
