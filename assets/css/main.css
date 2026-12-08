@@ -397,6 +397,7 @@ main.wide, .wide ~ footer.site, body:has(main.wide) header.site, body:has(main.w
 }
 
 .tile-l .cover img { width: 48rem; }  /* larger in the large tiles, cropped like the others */
+.tile .cover img { opacity: 0.7; }  /* muted, so text in the image reads as secondary to the tile's text */
 
 /* tiles with a cover get one more row for the image */
 .tile-s.has-cover { grid-row: span 3; }
