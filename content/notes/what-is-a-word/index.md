@@ -91,9 +91,42 @@ The apostrophe, `#`, `@` and `-` are in the class too, so that *don't*, hashtags
 stay whole; they are stripped from the edges afterwards. With the marks added, every phrase in the table comes out as
 its words: `किताब` `पढ़ो`, `كَتَبَ` `الوَلَدُ`, `தமிழ்` `மொழி`.
 
+The marks matter in Latin script too, as soon as text is decomposed (more on that below). Turkish *lübnan* (Lebanon),
+written as *u* plus a combining diaeresis, is `lu` `bnan` for `\w+`, and Vietnamese *Việt* is `Vie` `t`. With the marks
+in the class, both stay whole.
+
 The loop over all 1.1 million code points runs once at import: about 0.2 seconds, and 299 ranges with the Unicode 14
 data of Python 3.11. Because it reads the running Python's Unicode database, marks added in later Unicode versions
 are picked up without a code change.
+
+## The same word, two spellings
+
+Unicode can write many characters in two ways: precomposed (*ü* as one code point) or decomposed (*u* followed by a
+combining diaeresis). The two forms, NFC and NFD, look identical on screen and are different strings. autofit2's bias
+evaluation sentences turned out to contain 1,078 lines in NFD, in 45 of their 50 languages: the script that had sampled
+them matched terms on NFKD-normalized text and then wrote out the normalized sentence instead of the original.
+
+That breaks two things. The first is comparison: a decomposed word is never equal to the same word in a wordlist or a
+training text, which are usually precomposed. The second was less expected. The tokenizer of multilingual-e5
+normalizes most scripts by itself, but not Hangul:
+
+| Text | NFC | NFD |
+|---|---|---|
+| 유럽 (Europe) | `▁유럽` | `▁` `ᄋ` `ᅲ` `ᄅ` `ᅥ` `ᆸ` |
+| Việt | `▁Việt` | `▁Vi` `ẹ` `t` |
+| lübnan | `▁l` `üb` `nan` | `▁l` `üb` `nan` |
+
+A decomposed Hangul syllable is a sequence of jamo, the letters of the alphabet, and the tokenizer passes them on one
+by one. Of the 111 Korean terms and their sentences, 124 of the 222 strings reached the model in this form, which it hardly ever saw in pretraining. The
+Korean bias evaluation had measured a model that could barely read its input: recomputed on normalized text, the
+false positive rate rose from 0.117 to 0.146.
+
+The fix is one normalization, applied to everything that gets compared. Training texts, wordlists and the evaluation
+sentences are all converted to NFC when they are loaded, the form most text on the web already has:
+
+```python
+x_train = [unicodedata.normalize('NFC', item['text']) for item in train_data]
+```
 
 ## Inflection, compounds, particles
 
@@ -113,6 +146,11 @@ listed = lambda w: (w in whitelist or any(w[:k] in whitelist for k in range(mini
                     or (w.endswith('s') and w[:-1] in whitelist) or (w.endswith('es') and w[:-2] in whitelist))
 ```
 
+The prefix rule only covers compounds that begin with the listed word. German just as often puts it at the end:
+*Saudreck* contains *Dreck* but doesn't begin with it. The script that samples the bias evaluation sentences, which only
+has to reject offensive ones, matches listed words anywhere in a word. For masking, that would be too generous: every
+word that happens to contain a short listed word would count as legitimate and escape the mask.
+
 ## What this doesn't solve
 
 Chinese, Japanese and Thai don't put spaces between words, and a regular expression can't find boundaries that aren't
@@ -120,6 +158,16 @@ marked. In these languages a "word" is a run of characters up to the next space 
 reading) is one word, and so is `日本語を勉強する` (to study Japanese). The attention is still counted correctly, just for
 longer units, and the prefix rule only helps where the listed word comes first. Doing better needs a segmenter per
 language, which is a dependency autofit2 doesn't take on for the sake of a ranking.
+
+Where boundaries are ignored even though they exist, it goes wrong quickly. The old sampler found a sentence for each
+bias term by substring search. Hungarian *apu* (dad) matched in *kapunk* (we get). In Korean, the search ran on the
+decomposed text, where a substring can start in the middle of a syllable: the jamo of 기자 (journalist) occur in 자기장
+(magnetic field), across the boundary between 기 and 장, and 그녀 (she) matched inside a slur. That put an offensive
+sentence into the set of neutral ones and made "she" look like a false positive. The resampled sentences match whole
+words of the NFC text, by the same definition as above. In
+Burmese and Thai, substring search is the only option, and it fails the same way: ရှေ့နေ (lawyer) turns up inside
+ရှေ့နောက် (back and forth), and Thai ชาเรีย (sharia) inside วิชาเรียน (school subject). Those sentences were only
+caught by reading them.
 
 So the definition of a word that autofit2 uses is: a run of letters, digits and combining marks, plus a few joining
 characters; matched against wordlists by prefix, with a shorter prefix where characters carry more meaning. It's not
