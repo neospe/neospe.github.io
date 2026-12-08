@@ -1,4 +1,4 @@
-/* generated: hugo gen chromastyles --style=github / github-dark, dark rules scoped for the switch */
+/* generated: hugo gen chromastyles --style=github / github-dark, dark rules scoped for the switch; punctuation (.p) red in both */
 .bg { background-color:#f7f7f7; }
  .chroma { background-color:#f7f7f7;-webkit-text-size-adjust:none; }
  .chroma .err { color:#f6f8fa;background-color:#82071e }
@@ -58,7 +58,7 @@
  .chroma .o { color:#0550ae }
  .chroma .ow { color:#0550ae }
  .chroma .or { color:#0550ae }
- .chroma .p { color:#1f2328 }
+ .chroma .p { color:#cf222e }
  .chroma .c { color:#57606a }
  .chroma .ch { color:#57606a }
  .chroma .cm { color:#57606a }
@@ -152,6 +152,9 @@
   :root:not(:has(#theme:checked)) .chroma .gt { color:#ff7b72 }
   :root:not(:has(#theme:checked)) .chroma .gl { text-decoration:underline }
   :root:not(:has(#theme:checked)) .chroma .w { color:#6e7681 }
+  /* github-dark leaves these at the text colour, without a rule the light colours would show through; punctuation red, like keywords */
+  :root:not(:has(#theme:checked)) .chroma .na, :root:not(:has(#theme:checked)) .chroma .nb, :root:not(:has(#theme:checked)) .chroma .bp { color:inherit }
+  :root:not(:has(#theme:checked)) .chroma .p { color:#ff7b72 }
 }
 @media (prefers-color-scheme: light) {
   :root:has(#theme:checked) .bg { color:#e6edf3;background-color:#0d1117; }
@@ -233,4 +236,7 @@
   :root:has(#theme:checked) .chroma .gt { color:#ff7b72 }
   :root:has(#theme:checked) .chroma .gl { text-decoration:underline }
   :root:has(#theme:checked) .chroma .w { color:#6e7681 }
+  /* github-dark leaves these at the text colour, without a rule the light colours would show through; punctuation red, like keywords */
+  :root:has(#theme:checked) .chroma .na, :root:has(#theme:checked) .chroma .nb, :root:has(#theme:checked) .chroma .bp { color:inherit }
+  :root:has(#theme:checked) .chroma .p { color:#ff7b72 }
 }
