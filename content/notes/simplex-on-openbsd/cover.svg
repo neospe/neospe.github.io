@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<style>
+.fg{fill:#1d1d1b}.mu{fill:#6b6b66}.mono{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
+.box{fill:#f2f2ee;stroke:#d6d6cf}.hl{fill:#f2f2ee;stroke:#9a3412;stroke-width:1.5}.ac{fill:#9a3412}
+@media (prefers-color-scheme: dark){.fg{fill:#e6e4dd}.mu{fill:#8f8d86}.box{fill:#1d1c1a;stroke:#3a3936}.hl{fill:#1d1c1a;stroke:#f0a37a}.ac{fill:#f0a37a}}
+</style>
+<g font-size="12" letter-spacing="1"><text class="mu" x="30" y="30">LAYER</text><text class="mu" x="400" y="30">WHAT CHANGES</text></g>
+<g font-size="17">
+<rect class="hl" x="30" y="46" width="340" height="46" rx="6"/><text class="fg" x="48" y="75">simplex-chat</text>
+<rect class="hl" x="30" y="100" width="340" height="46" rx="6"/><text class="fg" x="48" y="129">simplexmq</text>
+<rect class="box" x="30" y="154" width="340" height="46" rx="6"/><text class="fg" x="48" y="183">Haskell packages</text>
+<rect class="box" x="30" y="208" width="340" height="46" rx="6"/><text class="fg" x="48" y="237">GHC 9.10</text>
+<rect class="box" x="30" y="262" width="340" height="46" rx="6"/><text class="fg" x="48" y="291">OpenBSD</text>
+</g>
+<g font-size="15">
+<text class="ac mono" x="400" y="75">groupId → glGroupId</text>
+<text class="ac mono" x="400" y="129">no TCP_KEEPIDLE, INTVL, CNT</text>
+<text class="fg mono" x="400" y="183">cabal.project.local</text>
+<text class="mu" x="400" y="237">nothing, as packaged</text>
+<text class="fg mono" x="400" y="291">datasize-cur=infinity</text>
+</g>
+<g font-size="12" text-anchor="end"><text class="ac" x="356" y="74">patched</text><text class="ac" x="356" y="128">patched</text><text class="mu" x="356" y="182">newer bounds</text></g>
+</svg>

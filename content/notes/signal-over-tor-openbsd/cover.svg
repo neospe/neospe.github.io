@@ -1,0 +1,287 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330">
+<style>
+.fg{fill:#1d1d1b}.mu{fill:#6b6b66}.ac{fill:#9a3412}
+text{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;text-anchor:middle}
+.s{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;text-anchor:start}
+.c{fill:#f2f2ee;stroke:#d6d6cf}.end{fill:none;stroke:#a3a39b}.hl{fill:#f2f2ee;stroke:#9a3412}.stop{stroke:#9a3412;stroke-width:3}
+.t{fill:#9a3412;fill-opacity:.12;stroke:#9a3412}.d1,.d2,.d3,.d4{fill:#9a3412}.d1{fill-opacity:.3}.d2{fill-opacity:.22}.d3{fill-opacity:.14}.d4{fill-opacity:.07}
+@media (prefers-color-scheme: dark){.fg{fill:#e6e4dd}.mu{fill:#8f8d86}.ac{fill:#f0a37a}.c{fill:#1d1c1a;stroke:#3a3936}.end{stroke:#5b5a55}.hl{fill:#1d1c1a;stroke:#f0a37a}.stop{stroke:#f0a37a}.t{fill:#f0a37a;stroke:#f0a37a}.d1,.d2,.d3,.d4{fill:#f0a37a}}
+</style>
+<text class="mu s" x="50.0" y="28" >faro → Tor</text>
+<rect class="c" x="50.0" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="58.2" y="57" font-size="14">C</text>
+<rect class="c" x="68.4" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="76.6" y="57" font-size="14">O</text>
+<rect class="c" x="86.8" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="95.0" y="57" font-size="14">N</text>
+<rect class="c" x="105.2" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="113.4" y="57" font-size="14">N</text>
+<rect class="c" x="123.6" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="131.8" y="57" font-size="14">E</text>
+<rect class="c" x="142.0" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="150.2" y="57" font-size="14">C</text>
+<rect class="c" x="160.4" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="168.6" y="57" font-size="14">T</text>
+<rect class="c" x="178.8" y="38" width="16.4" height="28" rx="3"/>
+<rect class="hl" x="197.2" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="205.4" y="57" font-size="14">c</text>
+<rect class="hl" x="215.6" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="223.8" y="57" font-size="14">h</text>
+<rect class="hl" x="234.0" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="242.2" y="57" font-size="14">a</text>
+<rect class="hl" x="252.4" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="260.6" y="57" font-size="14">t</text>
+<rect class="hl" x="270.8" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="279.0" y="57" font-size="14">.</text>
+<rect class="hl" x="289.2" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="297.4" y="57" font-size="14">s</text>
+<rect class="hl" x="307.6" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="315.8" y="57" font-size="14">i</text>
+<rect class="hl" x="326.0" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="334.2" y="57" font-size="14">g</text>
+<rect class="hl" x="344.4" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="352.6" y="57" font-size="14">n</text>
+<rect class="hl" x="362.8" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="371.0" y="57" font-size="14">a</text>
+<rect class="hl" x="381.2" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="389.4" y="57" font-size="14">l</text>
+<rect class="hl" x="399.6" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="407.8" y="57" font-size="14">.</text>
+<rect class="hl" x="418.0" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="426.2" y="57" font-size="14">o</text>
+<rect class="hl" x="436.4" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="444.6" y="57" font-size="14">r</text>
+<rect class="hl" x="454.8" y="38" width="16.4" height="28" rx="3"/>
+<text class="ac" x="463.0" y="57" font-size="14">g</text>
+<rect class="c" x="473.2" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="481.4" y="57" font-size="14">:</text>
+<rect class="c" x="491.6" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="499.8" y="57" font-size="14">4</text>
+<rect class="c" x="510.0" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="518.2" y="57" font-size="14">4</text>
+<rect class="c" x="528.4" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="536.6" y="57" font-size="14">3</text>
+<rect class="c" x="546.8" y="38" width="16.4" height="28" rx="3"/>
+<rect class="c" x="565.2" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="573.4" y="57" font-size="14">H</text>
+<rect class="c" x="583.6" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="591.8" y="57" font-size="14">T</text>
+<rect class="c" x="602.0" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="610.2" y="57" font-size="14">T</text>
+<rect class="c" x="620.4" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="628.6" y="57" font-size="14">P</text>
+<rect class="c" x="638.8" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="647.0" y="57" font-size="14">/</text>
+<rect class="c" x="657.2" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="665.4" y="57" font-size="14">1</text>
+<rect class="c" x="675.6" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="683.8" y="57" font-size="14">.</text>
+<rect class="c" x="694.0" y="38" width="16.4" height="28" rx="3"/>
+<text class="fg" x="702.2" y="57" font-size="14">1</text>
+<rect class="end" x="712.4" y="38" width="16.4" height="28" rx="3"/>
+<text class="mu" x="720.6" y="57" font-size="14">␍</text>
+<rect class="end" x="730.8" y="38" width="16.4" height="28" rx="3"/>
+<text class="mu" x="739.0" y="57" font-size="14">␊</text>
+<rect class="c" x="50.0" y="70" width="16.4" height="28" rx="3"/>
+<text class="fg" x="58.2" y="89" font-size="14">H</text>
+<rect class="c" x="68.4" y="70" width="16.4" height="28" rx="3"/>
+<text class="fg" x="76.6" y="89" font-size="14">o</text>
+<rect class="c" x="86.8" y="70" width="16.4" height="28" rx="3"/>
+<text class="fg" x="95.0" y="89" font-size="14">s</text>
+<rect class="c" x="105.2" y="70" width="16.4" height="28" rx="3"/>
+<text class="fg" x="113.4" y="89" font-size="14">t</text>
+<rect class="c" x="123.6" y="70" width="16.4" height="28" rx="3"/>
+<text class="fg" x="131.8" y="89" font-size="14">:</text>
+<rect class="c" x="142.0" y="70" width="16.4" height="28" rx="3"/>
+<rect class="hl" x="160.4" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="168.6" y="89" font-size="14">c</text>
+<rect class="hl" x="178.8" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="187.0" y="89" font-size="14">h</text>
+<rect class="hl" x="197.2" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="205.4" y="89" font-size="14">a</text>
+<rect class="hl" x="215.6" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="223.8" y="89" font-size="14">t</text>
+<rect class="hl" x="234.0" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="242.2" y="89" font-size="14">.</text>
+<rect class="hl" x="252.4" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="260.6" y="89" font-size="14">s</text>
+<rect class="hl" x="270.8" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="279.0" y="89" font-size="14">i</text>
+<rect class="hl" x="289.2" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="297.4" y="89" font-size="14">g</text>
+<rect class="hl" x="307.6" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="315.8" y="89" font-size="14">n</text>
+<rect class="hl" x="326.0" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="334.2" y="89" font-size="14">a</text>
+<rect class="hl" x="344.4" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="352.6" y="89" font-size="14">l</text>
+<rect class="hl" x="362.8" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="371.0" y="89" font-size="14">.</text>
+<rect class="hl" x="381.2" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="389.4" y="89" font-size="14">o</text>
+<rect class="hl" x="399.6" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="407.8" y="89" font-size="14">r</text>
+<rect class="hl" x="418.0" y="70" width="16.4" height="28" rx="3"/>
+<text class="ac" x="426.2" y="89" font-size="14">g</text>
+<rect class="c" x="436.4" y="70" width="16.4" height="28" rx="3"/>
+<text class="fg" x="444.6" y="89" font-size="14">:</text>
+<rect class="c" x="454.8" y="70" width="16.4" height="28" rx="3"/>
+<text class="fg" x="463.0" y="89" font-size="14">4</text>
+<rect class="c" x="473.2" y="70" width="16.4" height="28" rx="3"/>
+<text class="fg" x="481.4" y="89" font-size="14">4</text>
+<rect class="c" x="491.6" y="70" width="16.4" height="28" rx="3"/>
+<text class="fg" x="499.8" y="89" font-size="14">3</text>
+<rect class="end" x="510.0" y="70" width="16.4" height="28" rx="3"/>
+<text class="mu" x="518.2" y="89" font-size="14">␍</text>
+<rect class="end" x="528.4" y="70" width="16.4" height="28" rx="3"/>
+<text class="mu" x="536.6" y="89" font-size="14">␊</text>
+<rect class="end" x="546.8" y="70" width="16.4" height="28" rx="3"/>
+<text class="mu" x="555.0" y="89" font-size="14">␍</text>
+<rect class="end" x="565.2" y="70" width="16.4" height="28" rx="3"/>
+<text class="mu" x="573.4" y="89" font-size="14">␊</text>
+<text class="ac s" x="593.6" y="89" >the name, not looked up</text>
+<text class="mu s" x="50.0" y="132" >Tor → faro</text>
+<rect class="c" x="50.0" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="58.2" y="161" font-size="14">H</text>
+<rect class="c" x="68.4" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="76.6" y="161" font-size="14">T</text>
+<rect class="c" x="86.8" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="95.0" y="161" font-size="14">T</text>
+<rect class="c" x="105.2" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="113.4" y="161" font-size="14">P</text>
+<rect class="c" x="123.6" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="131.8" y="161" font-size="14">/</text>
+<rect class="c" x="142.0" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="150.2" y="161" font-size="14">1</text>
+<rect class="c" x="160.4" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="168.6" y="161" font-size="14">.</text>
+<rect class="c" x="178.8" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="187.0" y="161" font-size="14">0</text>
+<rect class="c" x="197.2" y="142" width="16.4" height="28" rx="3"/>
+<rect class="c" x="215.6" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="223.8" y="161" font-size="14">2</text>
+<rect class="c" x="234.0" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="242.2" y="161" font-size="14">0</text>
+<rect class="c" x="252.4" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="260.6" y="161" font-size="14">0</text>
+<rect class="c" x="270.8" y="142" width="16.4" height="28" rx="3"/>
+<rect class="c" x="289.2" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="297.4" y="161" font-size="14">O</text>
+<rect class="c" x="307.6" y="142" width="16.4" height="28" rx="3"/>
+<text class="fg" x="315.8" y="161" font-size="14">K</text>
+<rect class="end" x="326.0" y="142" width="16.4" height="28" rx="3"/>
+<text class="mu" x="334.2" y="161" font-size="14">␍</text>
+<rect class="end" x="344.4" y="142" width="16.4" height="28" rx="3"/>
+<text class="mu" x="352.6" y="161" font-size="14">␊</text>
+<text class="mu s" x="370.8" y="161" >more headers</text>
+<rect class="end" x="460.8" y="142" width="16.4" height="28" rx="3"/>
+<text class="mu" x="469.0" y="161" font-size="14">␍</text>
+<rect class="end" x="479.2" y="142" width="16.4" height="28" rx="3"/>
+<text class="mu" x="487.4" y="161" font-size="14">␊</text>
+<rect class="end" x="497.6" y="142" width="16.4" height="28" rx="3"/>
+<text class="mu" x="505.8" y="161" font-size="14">␍</text>
+<rect class="end" x="516.0" y="142" width="16.4" height="28" rx="3"/>
+<text class="mu" x="524.2" y="161" font-size="14">␊</text>
+<path class="stop" d="M536.4,134 V178"/>
+<text class="ac s" x="546.4" y="161" >faro stops reading here</text>
+<text class="mu s" x="50.0" y="222" >faro ⇄ Signal, through the open tunnel</text>
+<rect class="t" x="50.0" y="232" width="16.4" height="28" rx="3"/>
+<text class="ac" x="58.2" y="251" font-size="10">16</text>
+<rect class="t" x="68.4" y="232" width="16.4" height="28" rx="3"/>
+<text class="ac" x="76.6" y="251" font-size="10">03</text>
+<rect class="t" x="86.8" y="232" width="16.4" height="28" rx="3"/>
+<text class="ac" x="95.0" y="251" font-size="10">01</text>
+<rect class="t" x="105.2" y="232" width="16.4" height="28" rx="3"/>
+<text class="ac" x="113.4" y="251" font-size="10">02</text>
+<rect class="t" x="123.6" y="232" width="16.4" height="28" rx="3"/>
+<text class="ac" x="131.8" y="251" font-size="10">00</text>
+<rect class="t" x="142.0" y="232" width="16.4" height="28" rx="3"/>
+<text class="ac" x="150.2" y="251" font-size="10">01</text>
+<rect class="t" x="160.4" y="232" width="16.4" height="28" rx="3"/>
+<text class="ac" x="168.6" y="251" font-size="10">00</text>
+<rect class="t" x="178.8" y="232" width="16.4" height="28" rx="3"/>
+<text class="ac" x="187.0" y="251" font-size="10">01</text>
+<rect class="t" x="197.2" y="232" width="16.4" height="28" rx="3"/>
+<text class="ac" x="205.4" y="251" font-size="10">fc</text>
+<rect class="t" x="215.6" y="232" width="16.4" height="28" rx="3"/>
+<text class="ac" x="223.8" y="251" font-size="10">03</text>
+<rect class="t" x="234.0" y="232" width="16.4" height="28" rx="3"/>
+<text class="ac" x="242.2" y="251" font-size="10">03</text>
+<rect class="d1" x="252.4" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d1" x="270.8" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d1" x="289.2" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d1" x="307.6" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d1" x="326.0" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d1" x="344.4" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="362.8" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="381.2" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="399.6" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="418.0" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="436.4" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="454.8" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="473.2" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="491.6" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="510.0" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="528.4" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="546.8" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="565.2" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="583.6" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="602.0" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="620.4" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="638.8" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="657.2" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="675.6" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="694.0" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="712.4" y="232" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="730.8" y="232" width="16.4" height="28" rx="3"/>
+<rect class="t" x="50.0" y="264" width="16.4" height="28" rx="3"/>
+<text class="ac" x="58.2" y="283" font-size="10">16</text>
+<rect class="t" x="68.4" y="264" width="16.4" height="28" rx="3"/>
+<text class="ac" x="76.6" y="283" font-size="10">03</text>
+<rect class="t" x="86.8" y="264" width="16.4" height="28" rx="3"/>
+<text class="ac" x="95.0" y="283" font-size="10">03</text>
+<rect class="t" x="105.2" y="264" width="16.4" height="28" rx="3"/>
+<text class="ac" x="113.4" y="283" font-size="10">00</text>
+<rect class="t" x="123.6" y="264" width="16.4" height="28" rx="3"/>
+<text class="ac" x="131.8" y="283" font-size="10">7a</text>
+<rect class="t" x="142.0" y="264" width="16.4" height="28" rx="3"/>
+<text class="ac" x="150.2" y="283" font-size="10">02</text>
+<rect class="t" x="160.4" y="264" width="16.4" height="28" rx="3"/>
+<text class="ac" x="168.6" y="283" font-size="10">00</text>
+<rect class="t" x="178.8" y="264" width="16.4" height="28" rx="3"/>
+<text class="ac" x="187.0" y="283" font-size="10">00</text>
+<rect class="t" x="197.2" y="264" width="16.4" height="28" rx="3"/>
+<text class="ac" x="205.4" y="283" font-size="10">76</text>
+<rect class="t" x="215.6" y="264" width="16.4" height="28" rx="3"/>
+<text class="ac" x="223.8" y="283" font-size="10">03</text>
+<rect class="t" x="234.0" y="264" width="16.4" height="28" rx="3"/>
+<text class="ac" x="242.2" y="283" font-size="10">03</text>
+<rect class="d1" x="252.4" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d1" x="270.8" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d1" x="289.2" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d1" x="307.6" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d1" x="326.0" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d1" x="344.4" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="362.8" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="381.2" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="399.6" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="418.0" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="436.4" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d2" x="454.8" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="473.2" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="491.6" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="510.0" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="528.4" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="546.8" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d3" x="565.2" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="583.6" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="602.0" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="620.4" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="638.8" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="657.2" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="675.6" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="694.0" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="712.4" y="264" width="16.4" height="28" rx="3"/>
+<rect class="d4" x="730.8" y="264" width="16.4" height="28" rx="3"/>
+<text class="mu s" x="50.0" y="314" >TLS from the first byte (16 = handshake). Tor passes it on without being able to read the messages.</text>
+</svg>
